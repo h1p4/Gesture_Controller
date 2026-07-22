@@ -1,0 +1,10 @@
+{
+  "source_directory": "C:/Users/TU_USUARIO/Documents/ArchivosASubir",
+  "repo_remote_url": "https://github.com/TU_USUARIO/TU_REPO.git",
+  "github_username": "TU_USUARIO",
+  "github_token": "ghp_TU_TOKEN_PERSONAL_DE_ACCESO",
+  "github_branch": "main",
+  "target_subfolder": "",
+  "commit_message_template": "Subida diaria: {filename}",
+  "max_retries_per_file": 5
+}

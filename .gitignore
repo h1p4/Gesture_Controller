@@ -1,0 +1,10 @@
+# Datos sensibles / locales - NUNCA subir esto
+config.local.json
+state/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
